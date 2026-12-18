@@ -1,6 +1,6 @@
 class ApplicationRecord < ActiveRecord::Base
-  include Bemi::RecordQueryHelpers
-  bemi_change_class 'BemiChange'
+  include PgStack::RecordQueryHelpers
+  pgstack_change_class 'PgstackChange'
 
   primary_abstract_class
 end

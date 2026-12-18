@@ -99,9 +99,6 @@ GEM
   specs:
     ast (2.4.2)
     base64 (0.2.0)
-    bemi-rails (0.4.0)
-      activerecord (>= 6.0.0)
-      railties (>= 6.0.0)
     bigdecimal (3.1.6)
     bindex (0.8.1)
     bootsnap (1.18.3)
@@ -168,6 +165,9 @@ GEM
       ast (~> 2.4.1)
       racc
     pg (1.5.6)
+    pgstack-rails (0.5.0)
+      activerecord (>= 6.0.0)
+      railties (>= 6.0.0)
     psych (5.1.2)
       stringio
     puma (6.4.2)
@@ -255,16 +255,17 @@ PLATFORMS
   aarch64-linux
   arm64-darwin-22
   arm64-darwin-23
+  arm64-darwin-25
   x86_64-linux
 
 DEPENDENCIES
-  bemi-rails (~> 0.4.0)
   bootsnap
   brakeman
   debug
   importmap-rails
   jbuilder
   pg (~> 1.1)
+  pgstack-rails (= 0.5.0)
   puma (>= 5.0)
   rails!
   rubocop-rails-omakase
@@ -273,4 +274,4 @@ DEPENDENCIES
   web-console
 
 BUNDLED WITH
-   2.4.20
+   2.6.9

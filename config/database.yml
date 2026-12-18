@@ -28,24 +28,24 @@ default: &default
 development:
   primary:
     <<: *default
-    database: bemi_dev_source
+    database: pgstack_dev_source
     port: 5434
-  bemi:
+  pgstack:
     adapter: postgresql
     encoding: unicode
     pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
-    host: <%= ENV["DESTINATION_DB_HOST"] %>
-    port: <%= ENV["DESTINATION_DB_PORT"] %>
-    database: <%= ENV["DESTINATION_DB_DATABASE"] %>
-    username: <%= ENV["DESTINATION_DB_USERNAME"] %>
-    password: <%= ENV["DESTINATION_DB_PASSWORD"] %>
-    migrations_paths: db/bemi_migrate
+    host: <%= ENV["PGSTACK_DB_HOST"] %>
+    port: <%= ENV["PGSTACK_DB_PORT"] %>
+    database: <%= ENV["PGSTACK_DB_DATABASE"] %>
+    username: <%= ENV["PGSTACK_DB_USERNAME"] %>
+    password: <%= ENV["PGSTACK_DB_PASSWORD"] %>
+    migrations_paths: db/pgstack_migrate
 
   # The specified database role being used to connect to PostgreSQL.
   # To create additional roles in PostgreSQL see `$ createuser --help`.
   # When left blank, PostgreSQL will use the default role. This is
   # the same name as the operating system user running Rails.
-  #username: bemi_rails_example
+  #username: pgstack_rails_example
 
   # The password associated with the PostgreSQL role (username).
   #password:
@@ -72,7 +72,7 @@ development:
 # Do not set this db to the same as development or production.
 test:
   <<: *default
-  database: bemi_rails_example_test
+  database: pgstack_rails_example_test
 
 # As with config/credentials.yml, you never want to store sensitive information,
 # like your database password, in your source code. If your source code is
@@ -96,6 +96,6 @@ test:
 #
 production:
   <<: *default
-  database: bemi_rails_example_production
-  username: bemi_rails_example
-  password: <%= ENV["BEMI_RAILS_EXAMPLE_DATABASE_PASSWORD"] %>
+  database: pgstack_rails_example_production
+  username: pgstack_rails_example
+  password: <%= ENV["PGSTACK_RAILS_EXAMPLE_DATABASE_PASSWORD"] %>

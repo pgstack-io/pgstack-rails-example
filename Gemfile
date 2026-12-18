@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-gem 'bemi-rails', '~> 0.4.0'
+gem "pgstack-rails", "0.5.0"
 
 # Use main development branch of Rails
 gem "rails", github: "rails/rails", branch: "main"

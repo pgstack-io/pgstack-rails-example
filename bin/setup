@@ -2,7 +2,7 @@
 require "fileutils"
 
 APP_ROOT = File.expand_path("..", __dir__)
-APP_NAME = "bemi_rails_example"
+APP_NAME = "pgstack_rails_example"
 
 def system!(*args)
   system(*args, exception: true)
